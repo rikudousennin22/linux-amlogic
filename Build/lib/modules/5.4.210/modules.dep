@@ -1,0 +1,275 @@
+kernel/arch/arm64/crypto/chacha-neon.ko:
+kernel/arch/arm64/crypto/poly1305-neon.ko:
+kernel/fs/nfs_common/nfs_acl.ko: kernel/net/sunrpc/sunrpc.ko
+kernel/fs/nfs_common/grace.ko:
+kernel/fs/binfmt_misc.ko:
+kernel/fs/fscache/fscache.ko:
+kernel/fs/coda/coda.ko:
+kernel/fs/nfs/nfs.ko: kernel/fs/lockd/lockd.ko kernel/fs/nfs_common/grace.ko kernel/net/sunrpc/sunrpc.ko
+kernel/fs/nfs/nfsv2.ko: kernel/fs/nfs/nfs.ko kernel/fs/lockd/lockd.ko kernel/fs/nfs_common/grace.ko kernel/net/sunrpc/sunrpc.ko
+kernel/fs/nfs/nfsv3.ko: kernel/fs/nfs_common/nfs_acl.ko kernel/fs/nfs/nfs.ko kernel/fs/lockd/lockd.ko kernel/fs/nfs_common/grace.ko kernel/net/sunrpc/sunrpc.ko
+kernel/fs/nfs/nfsv4.ko: kernel/net/dns_resolver/dns_resolver.ko kernel/fs/nfs/nfs.ko kernel/fs/lockd/lockd.ko kernel/fs/nfs_common/grace.ko kernel/net/sunrpc/sunrpc.ko
+kernel/fs/nfs/filelayout/nfs_layout_nfsv41_files.ko: kernel/fs/nfs/nfsv4.ko kernel/net/dns_resolver/dns_resolver.ko kernel/fs/nfs/nfs.ko kernel/fs/lockd/lockd.ko kernel/fs/nfs_common/grace.ko kernel/net/sunrpc/sunrpc.ko
+kernel/fs/nfs/blocklayout/blocklayoutdriver.ko: kernel/fs/nfs/nfsv4.ko kernel/net/dns_resolver/dns_resolver.ko kernel/fs/nfs/nfs.ko kernel/fs/lockd/lockd.ko kernel/fs/nfs_common/grace.ko kernel/net/sunrpc/sunrpc.ko
+kernel/fs/nfs/flexfilelayout/nfs_layout_flexfiles.ko: kernel/fs/nfs/nfsv4.ko kernel/net/dns_resolver/dns_resolver.ko kernel/fs/nfs/nfs.ko kernel/fs/lockd/lockd.ko kernel/fs/nfs_common/grace.ko kernel/net/sunrpc/sunrpc.ko
+kernel/fs/nfsd/nfsd.ko: kernel/net/sunrpc/auth_gss/auth_rpcgss.ko kernel/fs/nfs_common/nfs_acl.ko kernel/fs/lockd/lockd.ko kernel/fs/nfs_common/grace.ko kernel/net/sunrpc/sunrpc.ko
+kernel/fs/lockd/lockd.ko: kernel/fs/nfs_common/grace.ko kernel/net/sunrpc/sunrpc.ko
+kernel/fs/cifs/cifs.ko: kernel/fs/fscache/fscache.ko kernel/net/dns_resolver/dns_resolver.ko
+kernel/fs/jffs2/jffs2.ko:
+kernel/fs/overlayfs/overlay.ko:
+kernel/fs/afs/kafs.ko: kernel/net/rxrpc/rxrpc.ko kernel/net/dns_resolver/dns_resolver.ko
+kernel/fs/cachefiles/cachefiles.ko: kernel/fs/fscache/fscache.ko
+kernel/fs/efivarfs/efivarfs.ko:
+kernel/fs/erofs/erofs.ko:
+kernel/crypto/md4.ko:
+kernel/crypto/ccm.ko:
+kernel/drivers/char/hw_random/aml_rng.ko:
+kernel/drivers/block/zram/zram.ko:
+kernel/drivers/mtd/nand/spi/spinand.ko: kernel/drivers/amlogic/mtd/spi_nand/meson_spi_nand.ko kernel/drivers/amlogic/mtd/reserve/meson_mtd_reserve.ko
+kernel/drivers/mtd/spi-nor/spi-nor.ko:
+kernel/drivers/spi/aml_spicc.ko:
+kernel/drivers/spi/aml_spifc.ko:
+kernel/drivers/net/phy/meson-gxl.ko:
+kernel/drivers/net/phy/microchip.ko:
+kernel/drivers/net/wireless/mediatek/mt7601u/mt7601u.ko: kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko
+kernel/drivers/net/wireguard/wireguard.ko: kernel/lib/crypto/libchacha20poly1305.ko kernel/arch/arm64/crypto/chacha-neon.ko kernel/arch/arm64/crypto/poly1305-neon.ko kernel/lib/crypto/libcurve25519-generic.ko
+kernel/drivers/net/usb/catc.ko:
+kernel/drivers/net/usb/kaweth.ko:
+kernel/drivers/net/usb/pegasus.ko:
+kernel/drivers/net/usb/rtl8150.ko:
+kernel/drivers/net/usb/r8152.ko:
+kernel/drivers/net/usb/hso.ko:
+kernel/drivers/net/usb/lan78xx.ko:
+kernel/drivers/net/usb/asix.ko: kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/ax88179_178a.ko: kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/cdc_ether.ko: kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/cdc_eem.ko: kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/dm9601.ko: kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/sr9700.ko: kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/sr9800.ko: kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/smsc75xx.ko: kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/smsc95xx.ko: kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/gl620a.ko: kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/net1080.ko: kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/plusb.ko: kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/rndis_host.ko: kernel/drivers/net/usb/cdc_ether.ko kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/cdc_subset.ko: kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/zaurus.ko: kernel/drivers/net/usb/cdc_ether.ko kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/mcs7830.ko: kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/usbnet.ko:
+kernel/drivers/net/usb/int51x1.ko: kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/kalmia.ko: kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/ipheth.ko:
+kernel/drivers/net/usb/sierra_net.ko: kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/cx82310_eth.ko: kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/cdc_ncm.ko: kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/huawei_cdc_ncm.ko: kernel/drivers/usb/class/cdc-wdm.ko kernel/drivers/net/usb/cdc_ncm.ko kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/lg-vl600.ko: kernel/drivers/net/usb/cdc_ether.ko kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/qmi_wwan.ko: kernel/drivers/usb/class/cdc-wdm.ko kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/cdc_mbim.ko: kernel/drivers/usb/class/cdc-wdm.ko kernel/drivers/net/usb/cdc_ncm.ko kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/ch9200.ko: kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/aqc111.ko: kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/usb/class/cdc-wdm.ko:
+kernel/drivers/usb/misc/ezusb.ko:
+kernel/drivers/usb/gadget/function/usb_f_printer.ko:
+kernel/drivers/usb/gadget/legacy/g_printer.ko:
+kernel/drivers/usb/mon/usbmon.ko:
+kernel/drivers/usb/serial/usbserial.ko:
+kernel/drivers/usb/serial/aircable.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/ark3116.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/belkin_sa.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/ch341.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/cp210x.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/cyberjack.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/cypress_m8.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/digi_acceleport.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/io_edgeport.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/io_ti.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/empeg.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/f81232.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/f81534.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/ftdi_sio.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/garmin_gps.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/ipaq.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/ipw.ko: kernel/drivers/usb/serial/usb_wwan.ko kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/ir-usb.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/iuu_phoenix.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/keyspan.ko: kernel/drivers/usb/misc/ezusb.ko kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/keyspan_pda.ko: kernel/drivers/usb/misc/ezusb.ko kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/kl5kusb105.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/kobil_sct.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/mct_u232.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/metro-usb.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/mos7720.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/mos7840.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/mxuport.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/navman.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/omninet.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/opticon.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/option.ko: kernel/drivers/usb/serial/usb_wwan.ko kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/oti6858.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/pl2303.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/qcaux.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/qcserial.ko: kernel/drivers/usb/serial/usb_wwan.ko kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/quatech2.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/safe_serial.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/sierra.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/usb-serial-simple.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/spcp8x5.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/ssu100.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/symbolserial.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/usb_wwan.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/ti_usb_3410_5052.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/upd78f0730.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/visor.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/wishbone-serial.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/whiteheat.ko: kernel/drivers/usb/misc/ezusb.ko kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/xsens_mt.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/input/touchscreen/usbtouchscreen.ko:
+kernel/drivers/rtc/rtc-meson-vrtc.ko:
+kernel/drivers/i2c/i2c-mux.ko:
+kernel/drivers/media/usb/gspca/gspca_main.ko:
+kernel/drivers/pps/clients/pps-ktimer.ko:
+kernel/drivers/pps/clients/pps-gpio.ko:
+kernel/drivers/watchdog/meson_gxbb_wdt.ko:
+kernel/drivers/perf/arm_dsu_pmu.ko:
+kernel/drivers/amlogic/input/keyboard/gpio_keypad.ko:
+kernel/drivers/amlogic/input/ir/meson-remote.ko: kernel/drivers/amlogic/gki_tool/aml_gki_tool.ko
+kernel/drivers/amlogic/led/leds-tlc59116.ko:
+kernel/drivers/amlogic/led/leds_state.ko:
+kernel/drivers/amlogic/crypto/aml_crypto_dma.ko:
+kernel/drivers/amlogic/reg_access/reg_access.ko:
+kernel/drivers/amlogic/jtag/meson_jtag.ko:
+kernel/drivers/amlogic/reboot/reboot.ko:
+kernel/drivers/amlogic/gki_tool/aml_gki_tool.ko:
+kernel/drivers/amlogic/hifi4dsp/hifidsp.ko:
+kernel/drivers/amlogic/irblaster/aml_irblaster.ko:
+kernel/drivers/amlogic/mtd/nand/meson_mtd_nfc.ko: kernel/drivers/amlogic/gki_tool/aml_gki_tool.ko kernel/drivers/amlogic/mtd/reserve/meson_mtd_reserve.ko
+kernel/drivers/amlogic/mtd/reserve/meson_mtd_reserve.ko:
+kernel/drivers/amlogic/mtd/spi_nand/meson_spi_nand.ko: kernel/drivers/amlogic/mtd/reserve/meson_mtd_reserve.ko
+kernel/drivers/amlogic/mfh/aml_mfh.ko:
+kernel/drivers/target/target_core_mod.ko:
+kernel/drivers/target/target_core_iblock.ko: kernel/drivers/target/target_core_mod.ko
+kernel/drivers/target/target_core_file.ko: kernel/drivers/target/target_core_mod.ko
+kernel/drivers/target/target_core_pscsi.ko: kernel/drivers/target/target_core_mod.ko
+kernel/drivers/target/target_core_user.ko: kernel/drivers/target/target_core_mod.ko
+kernel/drivers/target/loopback/tcm_loop.ko: kernel/drivers/target/target_core_mod.ko
+kernel/drivers/target/iscsi/iscsi_target_mod.ko: kernel/drivers/target/target_core_mod.ko
+kernel/sound/core/snd-hwdep.ko:
+kernel/sound/usb/snd-usb-audio.ko: kernel/sound/core/snd-hwdep.ko kernel/sound/usb/snd-usbmidi-lib.ko
+kernel/sound/usb/snd-usbmidi-lib.ko:
+kernel/sound/soc/codecs/amlogic/snd-soc-dummy_codec.ko:
+kernel/sound/soc/codecs/amlogic/snd-soc-aml_t9015.ko:
+kernel/sound/soc/codecs/amlogic/snd-soc-aml_codec_tl1_acodec.ko:
+kernel/sound/soc/codecs/amlogic/snd-soc-tas5707.ko:
+kernel/sound/soc/codecs/amlogic/ad82584f.ko:
+kernel/sound/soc/codecs/amlogic/snd-soc-tas5805.ko:
+kernel/sound/soc/codecs/amlogic/snd-soc-tas5805m.ko:
+kernel/sound/soc/codecs/amlogic/snd-soc-tlv320adc5140.ko:
+kernel/sound/soc/codecs/snd-soc-hdmi-codec.ko:
+kernel/sound/soc/meson/snd-soc-meson-g12a-tohdmitx.ko:
+kernel/net/netfilter/ipset/ip_set_bitmap_ip.ko:
+kernel/net/netfilter/ipset/ip_set_bitmap_ipmac.ko:
+kernel/net/netfilter/ipset/ip_set_bitmap_port.ko:
+kernel/net/netfilter/ipset/ip_set_hash_ip.ko:
+kernel/net/netfilter/ipset/ip_set_hash_ipmac.ko:
+kernel/net/netfilter/ipset/ip_set_hash_ipmark.ko:
+kernel/net/netfilter/ipset/ip_set_hash_ipport.ko:
+kernel/net/netfilter/ipset/ip_set_hash_ipportip.ko:
+kernel/net/netfilter/ipset/ip_set_hash_ipportnet.ko:
+kernel/net/netfilter/ipset/ip_set_hash_mac.ko:
+kernel/net/netfilter/ipset/ip_set_hash_net.ko:
+kernel/net/netfilter/ipset/ip_set_hash_netport.ko:
+kernel/net/netfilter/ipset/ip_set_hash_netiface.ko:
+kernel/net/netfilter/ipset/ip_set_hash_netnet.ko:
+kernel/net/netfilter/ipset/ip_set_hash_netportnet.ko:
+kernel/net/netfilter/ipset/ip_set_list_set.ko:
+kernel/net/netfilter/nfnetlink_acct.ko:
+kernel/net/netfilter/nf_synproxy_core.ko:
+kernel/net/netfilter/nf_dup_netdev.ko:
+kernel/net/netfilter/nf_tables.ko:
+kernel/net/netfilter/nf_tables_set.ko: kernel/net/netfilter/nf_tables.ko
+kernel/net/netfilter/nft_compat.ko: kernel/net/netfilter/nf_tables.ko
+kernel/net/netfilter/nft_connlimit.ko: kernel/net/netfilter/nf_tables.ko
+kernel/net/netfilter/nft_numgen.ko: kernel/net/netfilter/nf_tables.ko
+kernel/net/netfilter/nft_ct.ko: kernel/net/netfilter/nf_tables.ko
+kernel/net/netfilter/nft_limit.ko: kernel/net/netfilter/nf_tables.ko
+kernel/net/netfilter/nft_nat.ko: kernel/net/netfilter/nf_tables.ko
+kernel/net/netfilter/nft_objref.ko: kernel/net/netfilter/nf_tables.ko
+kernel/net/netfilter/nft_queue.ko: kernel/net/netfilter/nf_tables.ko
+kernel/net/netfilter/nft_quota.ko: kernel/net/netfilter/nf_tables.ko
+kernel/net/netfilter/nft_reject.ko: kernel/net/netfilter/nf_tables.ko
+kernel/net/netfilter/nft_reject_inet.ko: kernel/net/netfilter/nft_reject.ko kernel/net/netfilter/nf_tables.ko
+kernel/net/netfilter/nft_tunnel.ko: kernel/net/netfilter/nf_tables.ko
+kernel/net/netfilter/nft_counter.ko: kernel/net/netfilter/nf_tables.ko
+kernel/net/netfilter/nft_log.ko: kernel/net/netfilter/nf_tables.ko
+kernel/net/netfilter/nft_masq.ko: kernel/net/netfilter/nf_tables.ko
+kernel/net/netfilter/nft_redir.ko: kernel/net/netfilter/nf_tables.ko
+kernel/net/netfilter/nft_hash.ko: kernel/net/netfilter/nf_tables.ko
+kernel/net/netfilter/nft_socket.ko: kernel/net/netfilter/nf_tables.ko
+kernel/net/netfilter/nft_osf.ko: kernel/net/netfilter/nf_tables.ko
+kernel/net/netfilter/nft_tproxy.ko: kernel/net/netfilter/nf_tables.ko
+kernel/net/netfilter/nft_xfrm.ko: kernel/net/netfilter/nf_tables.ko
+kernel/net/netfilter/nft_synproxy.ko: kernel/net/netfilter/nf_synproxy_core.ko kernel/net/netfilter/nf_tables.ko
+kernel/net/netfilter/nft_chain_nat.ko: kernel/net/netfilter/nf_tables.ko
+kernel/net/netfilter/nft_dup_netdev.ko: kernel/net/netfilter/nf_dup_netdev.ko kernel/net/netfilter/nf_tables.ko
+kernel/net/netfilter/nft_fwd_netdev.ko: kernel/net/netfilter/nf_dup_netdev.ko kernel/net/netfilter/nf_tables.ko
+kernel/net/netfilter/nf_flow_table.ko:
+kernel/net/netfilter/nf_flow_table_inet.ko: kernel/net/netfilter/nf_flow_table.ko kernel/net/netfilter/nf_tables.ko
+kernel/net/netfilter/xt_AUDIT.ko:
+kernel/net/netfilter/xt_CHECKSUM.ko:
+kernel/net/ipv4/netfilter/nft_reject_ipv4.ko: kernel/net/netfilter/nft_reject.ko kernel/net/netfilter/nf_tables.ko
+kernel/net/ipv4/netfilter/nft_dup_ipv4.ko: kernel/net/ipv4/netfilter/nf_dup_ipv4.ko kernel/net/netfilter/nf_tables.ko
+kernel/net/ipv4/netfilter/nf_dup_ipv4.ko:
+kernel/net/ipv4/ipcomp.ko:
+kernel/net/ipv4/xfrm4_tunnel.ko:
+kernel/net/ipv4/raw_diag.ko:
+kernel/net/ipv4/tcp_bbr.ko:
+kernel/net/ipv4/tcp_bic.ko:
+kernel/net/ipv4/tcp_cdg.ko:
+kernel/net/ipv4/tcp_dctcp.ko:
+kernel/net/ipv4/tcp_westwood.ko:
+kernel/net/ipv4/tcp_highspeed.ko:
+kernel/net/ipv4/tcp_hybla.ko:
+kernel/net/ipv4/tcp_htcp.ko:
+kernel/net/ipv4/tcp_vegas.ko:
+kernel/net/ipv4/tcp_nv.ko:
+kernel/net/ipv4/tcp_veno.ko:
+kernel/net/ipv4/tcp_scalable.ko:
+kernel/net/ipv4/tcp_lp.ko:
+kernel/net/ipv4/tcp_yeah.ko: kernel/net/ipv4/tcp_vegas.ko
+kernel/net/ipv4/tcp_illinois.ko:
+kernel/net/ipv6/netfilter/nft_reject_ipv6.ko: kernel/net/netfilter/nft_reject.ko kernel/net/netfilter/nf_tables.ko
+kernel/net/bridge/netfilter/nft_meta_bridge.ko: kernel/net/netfilter/nf_tables.ko
+kernel/net/bridge/netfilter/nft_reject_bridge.ko: kernel/net/netfilter/nft_reject.ko kernel/net/netfilter/nf_tables.ko
+kernel/net/bridge/netfilter/nf_conntrack_bridge.ko:
+kernel/net/bridge/netfilter/nf_log_bridge.ko:
+kernel/net/bridge/netfilter/ebtable_broute.ko:
+kernel/net/bridge/netfilter/ebtable_filter.ko:
+kernel/net/bridge/netfilter/ebtable_nat.ko:
+kernel/net/bridge/netfilter/ebt_802_3.ko:
+kernel/net/bridge/netfilter/ebt_among.ko:
+kernel/net/bridge/netfilter/ebt_arp.ko:
+kernel/net/bridge/netfilter/ebt_ip.ko:
+kernel/net/bridge/netfilter/ebt_ip6.ko:
+kernel/net/bridge/netfilter/ebt_limit.ko:
+kernel/net/bridge/netfilter/ebt_mark_m.ko:
+kernel/net/bridge/netfilter/ebt_pkttype.ko:
+kernel/net/bridge/netfilter/ebt_stp.ko:
+kernel/net/bridge/netfilter/ebt_vlan.ko:
+kernel/net/bridge/netfilter/ebt_arpreply.ko:
+kernel/net/bridge/netfilter/ebt_mark.ko:
+kernel/net/bridge/netfilter/ebt_dnat.ko:
+kernel/net/bridge/netfilter/ebt_redirect.ko:
+kernel/net/bridge/netfilter/ebt_snat.ko:
+kernel/net/bridge/netfilter/ebt_log.ko:
+kernel/net/bridge/netfilter/ebt_nflog.ko:
+kernel/net/wireless/cfg80211.ko:
+kernel/net/sunrpc/sunrpc.ko:
+kernel/net/sunrpc/auth_gss/auth_rpcgss.ko: kernel/net/sunrpc/sunrpc.ko
+kernel/net/rxrpc/rxrpc.ko:
+kernel/net/mac80211/mac80211.ko: kernel/net/wireless/cfg80211.ko
+kernel/net/dns_resolver/dns_resolver.ko:
+kernel/lib/crypto/libchacha20poly1305.ko: kernel/arch/arm64/crypto/chacha-neon.ko kernel/arch/arm64/crypto/poly1305-neon.ko
+kernel/lib/crypto/libcurve25519-generic.ko:
+kernel/lib/crypto/libcurve25519.ko:

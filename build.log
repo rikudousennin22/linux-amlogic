@@ -1,0 +1,272 @@
+scripts/kconfig/conf  --syncconfig Kconfig
+  CALL    scripts/atomic/check-atomics.sh
+  CALL    scripts/checksyscalls.sh
+  CHK     include/generated/compile.h
+  CC      drivers/amlogic/drm/meson_gem.o
+  CC      drivers/amlogic/drm/meson_fb.o
+  CC      drivers/amlogic/drm/meson_fbdev.o
+  GZIP    kernel/config_data.gz
+  CC      kernel/configs.o
+  CC [M]  sound/soc/amlogic/auge/extn.o
+  CC      drivers/amlogic/drm/meson_vpu.o
+  AR      kernel/built-in.a
+  CC      drivers/amlogic/drm/meson_drv.o
+cp ./arch/arm64/configs/meson64_gki_module_config drivers/amlogic/gki_tool/.gki_config
+  CC [M]  drivers/amlogic/gki_tool/gki_config.o
+  CC [M]  sound/soc/amlogic/auge/card.o
+  LD [M]  drivers/amlogic/gki_tool/aml_gki_tool.o
+  CC      drivers/amlogic/drm/meson_plane.o
+  CC      drivers/amlogic/drm/meson_atomic.o
+  CC      drivers/amlogic/drm/meson_sysfs.o
+  LD [M]  sound/soc/amlogic/snd_soc.o
+  CC      drivers/amlogic/drm/meson_writeback.o
+  CC      drivers/amlogic/media/media_main.o
+  CC      drivers/amlogic/drm/meson_logo.o
+  CC      drivers/amlogic/drm/meson_async_atomic.o
+  CC      drivers/amlogic/drm/meson_vpu_pipeline_traverse.o
+  CC      drivers/amlogic/media/common/uvm/meson_uvm_core.o
+  CC      drivers/amlogic/drm/meson_crtc.o
+  CC      drivers/amlogic/media/common/uvm/meson_uvm_nn_processor.o
+  CC      drivers/amlogic/drm/meson_vpu_pipeline.o
+  CC      drivers/amlogic/media/common/uvm/meson_uvm_aipq_processor.o
+  CC      drivers/amlogic/drm/meson_vpu_pipeline_private.o
+  CC      drivers/amlogic/media/common/uvm/meson_uvm_dalton_processor.o
+  CC      drivers/amlogic/media/common/uvm/meson_uvm_aiface_processor.o
+  CC      drivers/amlogic/media/common/uvm/meson_uvm_aicolor_processor.o
+  CC      drivers/amlogic/drm/meson_debugfs.o
+  CC      drivers/amlogic/media/common/uvm/meson_uvm_buffer_info.o
+  CC      drivers/amlogic/drm/meson_vpu_util.o
+  CC      drivers/amlogic/drm/meson_drm_bind.o
+  CC      drivers/amlogic/drm/meson_lcd.o
+  CC      drivers/amlogic/media/vout/vout_serve/dummy_venc.o
+  CC      drivers/amlogic/drm/meson_hdmi.o
+  CC      drivers/amlogic/drm/meson_cvbs.o
+  CC      drivers/amlogic/drm/vpu-hw/meson_vpu_video_wrapper.o
+  CC      drivers/amlogic/drm/vpu-hw/meson_vpu_osd_mif.o
+  CC      drivers/amlogic/drm/vpu-hw/meson_osd_afbc.o
+  CC      drivers/amlogic/drm/vpu-hw/meson_osd_scaler.o
+  CC      drivers/amlogic/drm/vpu-hw/meson_osd_proc.o
+  CC      drivers/amlogic/media/vout/vdac/vdac_dev.o
+  CC      drivers/amlogic/media/vout/vdac/vdac_config.o
+  CC      drivers/amlogic/drm/vpu-hw/meson_vpu_osdblend.o
+  CC      drivers/amlogic/drm/vpu-hw/meson_vpu_hdr_dv.o
+  CC      drivers/amlogic/drm/vpu-hw/meson_vpu_postblend.o
+  AR      drivers/amlogic/media/built-in.a
+  AR      drivers/amlogic/drm/built-in.a
+  AR      drivers/amlogic/built-in.a
+  AR      drivers/built-in.a
+  GEN     .version
+  CHK     include/generated/compile.h
+  UPD     include/generated/compile.h
+  CC      init/version.o
+  AR      init/built-in.a
+  LD      vmlinux.o
+  MODPOST vmlinux.o
+WARNING: "vpu_group_name" [vmlinux] is a static EXPORT_SYMBOL_GPL
+  MODINFO modules.builtin.modinfo
+  LD      .tmp_vmlinux.kallsyms1
+aarch64-linux-gnu-ld: warning: .tmp_vmlinux.kallsyms1 has a LOAD segment with RWX permissions
+aarch64-linux-gnu-ld: drivers/amlogic/media/media_main.o: in function `media_main_init':
+media_main.c:(.init.text+0x274): undefined reference to `mua_init'
+aarch64-linux-gnu-ld: drivers/amlogic/media/common/uvm/meson_uvm_nn_processor.o: in function `dump_hf':
+meson_uvm_nn_processor.c:(.text+0xc18): undefined reference to `codec_mm_vmap'
+aarch64-linux-gnu-ld: meson_uvm_nn_processor.c:(.text+0xc74): undefined reference to `codec_mm_unmap_phyaddr'
+aarch64-linux-gnu-ld: drivers/amlogic/media/common/uvm/meson_uvm_nn_processor.o: in function `nn_mod_setinfo':
+meson_uvm_nn_processor.c:(.text+0xddc): undefined reference to `meson_ion_share_fd_to_phys'
+aarch64-linux-gnu-ld: meson_uvm_nn_processor.c:(.text+0xef8): undefined reference to `codec_mm_vmap'
+aarch64-linux-gnu-ld: meson_uvm_nn_processor.c:(.text+0xf54): undefined reference to `codec_mm_unmap_phyaddr'
+aarch64-linux-gnu-ld: drivers/amlogic/media/common/uvm/meson_uvm_aipq_processor.o: in function `dump_vf':
+meson_uvm_aipq_processor.c:(.text+0x2e0): undefined reference to `codec_mm_vmap'
+aarch64-linux-gnu-ld: meson_uvm_aipq_processor.c:(.text+0x348): undefined reference to `codec_mm_unmap_phyaddr'
+aarch64-linux-gnu-ld: meson_uvm_aipq_processor.c:(.text+0x3ac): undefined reference to `codec_mm_vmap'
+aarch64-linux-gnu-ld: meson_uvm_aipq_processor.c:(.text+0x400): undefined reference to `codec_mm_unmap_phyaddr'
+aarch64-linux-gnu-ld: drivers/amlogic/media/common/uvm/meson_uvm_aipq_processor.o: in function `ge2d_vf_process':
+meson_uvm_aipq_processor.c:(.text+0x9bc): undefined reference to `canvas_read'
+aarch64-linux-gnu-ld: meson_uvm_aipq_processor.c:(.text+0x9c8): undefined reference to `canvas_read'
+aarch64-linux-gnu-ld: meson_uvm_aipq_processor.c:(.text+0x9d4): undefined reference to `canvas_read'
+aarch64-linux-gnu-ld: meson_uvm_aipq_processor.c:(.text+0xa2c): undefined reference to `get_ge2d_input_format'
+aarch64-linux-gnu-ld: meson_uvm_aipq_processor.c:(.text+0xa9c): undefined reference to `canvas_config'
+aarch64-linux-gnu-ld: meson_uvm_aipq_processor.c:(.text+0xaa8): undefined reference to `canvas_read'
+aarch64-linux-gnu-ld: meson_uvm_aipq_processor.c:(.text+0xb20): undefined reference to `ge2d_context_config_ex'
+aarch64-linux-gnu-ld: meson_uvm_aipq_processor.c:(.text+0xb4c): undefined reference to `stretchblt_noalpha'
+aarch64-linux-gnu-ld: meson_uvm_aipq_processor.c:(.text+0xba0): undefined reference to `canvas_config_config'
+aarch64-linux-gnu-ld: meson_uvm_aipq_processor.c:(.text+0xc1c): undefined reference to `create_ge2d_work_queue'
+aarch64-linux-gnu-ld: meson_uvm_aipq_processor.c:(.text+0xc50): undefined reference to `canvas_pool_map_alloc_canvas'
+aarch64-linux-gnu-ld: meson_uvm_aipq_processor.c:(.text+0xcc0): undefined reference to `canvas_pool_map_alloc_canvas'
+aarch64-linux-gnu-ld: meson_uvm_aipq_processor.c:(.text+0xcec): undefined reference to `canvas_pool_map_alloc_canvas'
+aarch64-linux-gnu-ld: meson_uvm_aipq_processor.c:(.text+0xd18): undefined reference to `canvas_pool_map_alloc_canvas'
+aarch64-linux-gnu-ld: meson_uvm_aipq_processor.c:(.text+0xd48): undefined reference to `canvas_pool_map_alloc_canvas'
+aarch64-linux-gnu-ld: meson_uvm_aipq_processor.c:(.text+0xd7c): undefined reference to `canvas_config_config'
+aarch64-linux-gnu-ld: meson_uvm_aipq_processor.c:(.text+0xd90): undefined reference to `canvas_config_config'
+aarch64-linux-gnu-ld: meson_uvm_aipq_processor.c:(.text+0xda0): undefined reference to `canvas_config_config'
+aarch64-linux-gnu-ld: meson_uvm_aipq_processor.c:(.text+0xdb0): undefined reference to `canvas_pool_map_alloc_canvas'
+aarch64-linux-gnu-ld: meson_uvm_aipq_processor.c:(.text+0xddc): undefined reference to `canvas_pool_map_alloc_canvas'
+aarch64-linux-gnu-ld: meson_uvm_aipq_processor.c:(.text+0xe08): undefined reference to `canvas_pool_map_alloc_canvas'
+aarch64-linux-gnu-ld: drivers/amlogic/media/common/uvm/meson_uvm_aipq_processor.o: in function `aipq_getinfo':
+meson_uvm_aipq_processor.c:(.text+0xef0): undefined reference to `meson_ion_share_fd_to_phys'
+aarch64-linux-gnu-ld: drivers/amlogic/media/common/uvm/meson_uvm_dalton_processor.o: in function `dump_vf':
+meson_uvm_dalton_processor.c:(.text+0x3b0): undefined reference to `codec_mm_vmap'
+aarch64-linux-gnu-ld: meson_uvm_dalton_processor.c:(.text+0x418): undefined reference to `codec_mm_unmap_phyaddr'
+aarch64-linux-gnu-ld: meson_uvm_dalton_processor.c:(.text+0x47c): undefined reference to `codec_mm_vmap'
+aarch64-linux-gnu-ld: meson_uvm_dalton_processor.c:(.text+0x4d0): undefined reference to `codec_mm_unmap_phyaddr'
+aarch64-linux-gnu-ld: drivers/amlogic/media/common/uvm/meson_uvm_dalton_processor.o: in function `ge2d_vf_process':
+meson_uvm_dalton_processor.c:(.text+0x5dc): undefined reference to `canvas_read'
+aarch64-linux-gnu-ld: meson_uvm_dalton_processor.c:(.text+0x5e8): undefined reference to `canvas_read'
+aarch64-linux-gnu-ld: meson_uvm_dalton_processor.c:(.text+0x5f4): undefined reference to `canvas_read'
+aarch64-linux-gnu-ld: meson_uvm_dalton_processor.c:(.text+0x64c): undefined reference to `get_ge2d_input_format'
+aarch64-linux-gnu-ld: meson_uvm_dalton_processor.c:(.text+0x6c8): undefined reference to `canvas_read'
+aarch64-linux-gnu-ld: meson_uvm_dalton_processor.c:(.text+0x73c): undefined reference to `ge2d_context_config_ex'
+aarch64-linux-gnu-ld: meson_uvm_dalton_processor.c:(.text+0x768): undefined reference to `stretchblt_noalpha'
+aarch64-linux-gnu-ld: meson_uvm_dalton_processor.c:(.text+0x7bc): undefined reference to `canvas_config_config'
+aarch64-linux-gnu-ld: meson_uvm_dalton_processor.c:(.text+0x838): undefined reference to `create_ge2d_work_queue'
+aarch64-linux-gnu-ld: meson_uvm_dalton_processor.c:(.text+0x86c): undefined reference to `canvas_pool_map_alloc_canvas'
+aarch64-linux-gnu-ld: meson_uvm_dalton_processor.c:(.text+0x8a8): undefined reference to `canvas_config'
+aarch64-linux-gnu-ld: meson_uvm_dalton_processor.c:(.text+0x8ec): undefined reference to `canvas_config'
+aarch64-linux-gnu-ld: meson_uvm_dalton_processor.c:(.text+0x920): undefined reference to `canvas_pool_map_alloc_canvas'
+aarch64-linux-gnu-ld: meson_uvm_dalton_processor.c:(.text+0x94c): undefined reference to `canvas_pool_map_alloc_canvas'
+aarch64-linux-gnu-ld: meson_uvm_dalton_processor.c:(.text+0x97c): undefined reference to `canvas_pool_map_alloc_canvas'
+aarch64-linux-gnu-ld: meson_uvm_dalton_processor.c:(.text+0x9ac): undefined reference to `canvas_pool_map_alloc_canvas'
+aarch64-linux-gnu-ld: meson_uvm_dalton_processor.c:(.text+0x9dc): undefined reference to `canvas_config_config'
+aarch64-linux-gnu-ld: meson_uvm_dalton_processor.c:(.text+0x9f0): undefined reference to `canvas_config_config'
+aarch64-linux-gnu-ld: meson_uvm_dalton_processor.c:(.text+0xa00): undefined reference to `canvas_config_config'
+aarch64-linux-gnu-ld: meson_uvm_dalton_processor.c:(.text+0xa10): undefined reference to `canvas_pool_map_alloc_canvas'
+aarch64-linux-gnu-ld: meson_uvm_dalton_processor.c:(.text+0xa3c): undefined reference to `canvas_pool_map_alloc_canvas'
+aarch64-linux-gnu-ld: meson_uvm_dalton_processor.c:(.text+0xa68): undefined reference to `canvas_pool_map_alloc_canvas'
+aarch64-linux-gnu-ld: drivers/amlogic/media/common/uvm/meson_uvm_dalton_processor.o: in function `dalton_getinfo':
+meson_uvm_dalton_processor.c:(.text+0xd70): undefined reference to `meson_ion_share_fd_to_phys'
+aarch64-linux-gnu-ld: drivers/amlogic/media/common/uvm/meson_uvm_aiface_processor.o: in function `dump_vf':
+meson_uvm_aiface_processor.c:(.text+0x478): undefined reference to `codec_mm_vmap'
+aarch64-linux-gnu-ld: meson_uvm_aiface_processor.c:(.text+0x4e0): undefined reference to `codec_mm_unmap_phyaddr'
+aarch64-linux-gnu-ld: meson_uvm_aiface_processor.c:(.text+0x544): undefined reference to `codec_mm_vmap'
+aarch64-linux-gnu-ld: meson_uvm_aiface_processor.c:(.text+0x598): undefined reference to `codec_mm_unmap_phyaddr'
+aarch64-linux-gnu-ld: drivers/amlogic/media/common/uvm/meson_uvm_aiface_processor.o: in function `ge2d_vf_process':
+meson_uvm_aiface_processor.c:(.text+0x69c): undefined reference to `canvas_read'
+aarch64-linux-gnu-ld: meson_uvm_aiface_processor.c:(.text+0x6a8): undefined reference to `canvas_read'
+aarch64-linux-gnu-ld: meson_uvm_aiface_processor.c:(.text+0x6b4): undefined reference to `canvas_read'
+aarch64-linux-gnu-ld: meson_uvm_aiface_processor.c:(.text+0x70c): undefined reference to `get_ge2d_input_format'
+aarch64-linux-gnu-ld: meson_uvm_aiface_processor.c:(.text+0x788): undefined reference to `canvas_config'
+aarch64-linux-gnu-ld: meson_uvm_aiface_processor.c:(.text+0x794): undefined reference to `canvas_read'
+aarch64-linux-gnu-ld: meson_uvm_aiface_processor.c:(.text+0x808): undefined reference to `ge2d_context_config_ex'
+aarch64-linux-gnu-ld: meson_uvm_aiface_processor.c:(.text+0x834): undefined reference to `stretchblt_noalpha'
+aarch64-linux-gnu-ld: meson_uvm_aiface_processor.c:(.text+0x888): undefined reference to `canvas_config_config'
+aarch64-linux-gnu-ld: meson_uvm_aiface_processor.c:(.text+0x918): undefined reference to `canvas_config'
+aarch64-linux-gnu-ld: meson_uvm_aiface_processor.c:(.text+0x920): undefined reference to `create_ge2d_work_queue'
+aarch64-linux-gnu-ld: meson_uvm_aiface_processor.c:(.text+0x954): undefined reference to `canvas_pool_map_alloc_canvas'
+aarch64-linux-gnu-ld: meson_uvm_aiface_processor.c:(.text+0x9cc): undefined reference to `canvas_pool_map_alloc_canvas'
+aarch64-linux-gnu-ld: meson_uvm_aiface_processor.c:(.text+0x9f8): undefined reference to `canvas_pool_map_alloc_canvas'
+aarch64-linux-gnu-ld: meson_uvm_aiface_processor.c:(.text+0xa24): undefined reference to `canvas_pool_map_alloc_canvas'
+aarch64-linux-gnu-ld: meson_uvm_aiface_processor.c:(.text+0xa54): undefined reference to `canvas_pool_map_alloc_canvas'
+aarch64-linux-gnu-ld: meson_uvm_aiface_processor.c:(.text+0xa88): undefined reference to `canvas_config_config'
+aarch64-linux-gnu-ld: meson_uvm_aiface_processor.c:(.text+0xa9c): undefined reference to `canvas_config_config'
+aarch64-linux-gnu-ld: meson_uvm_aiface_processor.c:(.text+0xaac): undefined reference to `canvas_config_config'
+aarch64-linux-gnu-ld: meson_uvm_aiface_processor.c:(.text+0xabc): undefined reference to `canvas_pool_map_alloc_canvas'
+aarch64-linux-gnu-ld: meson_uvm_aiface_processor.c:(.text+0xae8): undefined reference to `canvas_pool_map_alloc_canvas'
+aarch64-linux-gnu-ld: meson_uvm_aiface_processor.c:(.text+0xb14): undefined reference to `canvas_pool_map_alloc_canvas'
+aarch64-linux-gnu-ld: drivers/amlogic/media/common/uvm/meson_uvm_aiface_processor.o: in function `aiface_getinfo':
+meson_uvm_aiface_processor.c:(.text+0xe14): undefined reference to `meson_ion_share_fd_to_phys'
+aarch64-linux-gnu-ld: drivers/amlogic/media/common/uvm/meson_uvm_aicolor_processor.o: in function `dump_vf':
+meson_uvm_aicolor_processor.c:(.text+0x418): undefined reference to `codec_mm_vmap'
+aarch64-linux-gnu-ld: meson_uvm_aicolor_processor.c:(.text+0x480): undefined reference to `codec_mm_unmap_phyaddr'
+aarch64-linux-gnu-ld: meson_uvm_aicolor_processor.c:(.text+0x4e4): undefined reference to `codec_mm_vmap'
+aarch64-linux-gnu-ld: meson_uvm_aicolor_processor.c:(.text+0x538): undefined reference to `codec_mm_unmap_phyaddr'
+aarch64-linux-gnu-ld: drivers/amlogic/media/common/uvm/meson_uvm_aicolor_processor.o: in function `ge2d_vf_process':
+meson_uvm_aicolor_processor.c:(.text+0x63c): undefined reference to `canvas_read'
+aarch64-linux-gnu-ld: meson_uvm_aicolor_processor.c:(.text+0x648): undefined reference to `canvas_read'
+aarch64-linux-gnu-ld: meson_uvm_aicolor_processor.c:(.text+0x654): undefined reference to `canvas_read'
+aarch64-linux-gnu-ld: meson_uvm_aicolor_processor.c:(.text+0x6ac): undefined reference to `get_ge2d_input_format'
+aarch64-linux-gnu-ld: meson_uvm_aicolor_processor.c:(.text+0x728): undefined reference to `canvas_config'
+aarch64-linux-gnu-ld: meson_uvm_aicolor_processor.c:(.text+0x734): undefined reference to `canvas_read'
+aarch64-linux-gnu-ld: meson_uvm_aicolor_processor.c:(.text+0x7a8): undefined reference to `ge2d_context_config_ex'
+aarch64-linux-gnu-ld: meson_uvm_aicolor_processor.c:(.text+0x7d4): undefined reference to `stretchblt_noalpha'
+aarch64-linux-gnu-ld: meson_uvm_aicolor_processor.c:(.text+0x828): undefined reference to `canvas_config_config'
+aarch64-linux-gnu-ld: meson_uvm_aicolor_processor.c:(.text+0x8b8): undefined reference to `canvas_config'
+aarch64-linux-gnu-ld: meson_uvm_aicolor_processor.c:(.text+0x8c0): undefined reference to `create_ge2d_work_queue'
+aarch64-linux-gnu-ld: meson_uvm_aicolor_processor.c:(.text+0x8f4): undefined reference to `canvas_pool_map_alloc_canvas'
+aarch64-linux-gnu-ld: meson_uvm_aicolor_processor.c:(.text+0x96c): undefined reference to `canvas_pool_map_alloc_canvas'
+aarch64-linux-gnu-ld: meson_uvm_aicolor_processor.c:(.text+0x998): undefined reference to `canvas_pool_map_alloc_canvas'
+aarch64-linux-gnu-ld: meson_uvm_aicolor_processor.c:(.text+0x9c4): undefined reference to `canvas_pool_map_alloc_canvas'
+aarch64-linux-gnu-ld: meson_uvm_aicolor_processor.c:(.text+0x9f4): undefined reference to `canvas_pool_map_alloc_canvas'
+aarch64-linux-gnu-ld: meson_uvm_aicolor_processor.c:(.text+0xa28): undefined reference to `canvas_config_config'
+aarch64-linux-gnu-ld: meson_uvm_aicolor_processor.c:(.text+0xa3c): undefined reference to `canvas_config_config'
+aarch64-linux-gnu-ld: meson_uvm_aicolor_processor.c:(.text+0xa4c): undefined reference to `canvas_config_config'
+aarch64-linux-gnu-ld: meson_uvm_aicolor_processor.c:(.text+0xa5c): undefined reference to `canvas_pool_map_alloc_canvas'
+aarch64-linux-gnu-ld: meson_uvm_aicolor_processor.c:(.text+0xa88): undefined reference to `canvas_pool_map_alloc_canvas'
+aarch64-linux-gnu-ld: meson_uvm_aicolor_processor.c:(.text+0xab4): undefined reference to `canvas_pool_map_alloc_canvas'
+aarch64-linux-gnu-ld: drivers/amlogic/media/common/uvm/meson_uvm_aicolor_processor.o: in function `aicolor_getinfo':
+meson_uvm_aicolor_processor.c:(.text+0xdb0): undefined reference to `meson_ion_share_fd_to_phys'
+aarch64-linux-gnu-ld: drivers/amlogic/media/vout/hdmitx/hdmi_tx_20/hdmi_tx_main.o: in function `amhdmitx_remove':
+hdmi_tx_main.c:(.text+0x3ae0): undefined reference to `aout_unregister_client'
+aarch64-linux-gnu-ld: drivers/amlogic/media/vout/hdmitx/hdmi_tx_20/hdmi_tx_main.o: in function `amhdmitx_probe':
+hdmi_tx_main.c:(.text.unlikely+0x2070): undefined reference to `aout_register_client'
+aarch64-linux-gnu-ld: drivers/amlogic/media/vout/hdmitx/hdmi_tx_20/hw/hw_clk.o: in function `hdmitx_set_clk':
+hw_clk.c:(.text+0x129c): undefined reference to `meson_clk_measure_with_precision'
+aarch64-linux-gnu-ld: drivers/amlogic/media/vout/cvbs/cvbs_out.o: in function `cvbs_module_disable':
+cvbs_out.c:(.text.unlikely+0x238): undefined reference to `amvecm_clip_range_limit'
+aarch64-linux-gnu-ld: drivers/amlogic/media/vout/cvbs/cvbs_out.o: in function `cvbs_set_current_vmode.part.0':
+cvbs_out.c:(.text.unlikely+0x2e0): undefined reference to `amvecm_clip_range_limit'
+aarch64-linux-gnu-ld: drivers/amlogic/drm/meson_gem.o: in function `am_meson_gem_object_create.part.0':
+meson_gem.c:(.text+0xf4): undefined reference to `meson_ion_cma_heap_id_get'
+aarch64-linux-gnu-ld: meson_gem.c:(.text+0x120): undefined reference to `meson_ion_cma_heap_id_get'
+aarch64-linux-gnu-ld: meson_gem.c:(.text+0x128): undefined reference to `meson_ion_fb_heap_id_get'
+aarch64-linux-gnu-ld: meson_gem.c:(.text+0x184): undefined reference to `codec_mm_alloc_for_dma'
+aarch64-linux-gnu-ld: meson_gem.c:(.text+0x274): undefined reference to `meson_ion_buffer_to_phys'
+aarch64-linux-gnu-ld: meson_gem.c:(.text+0x354): undefined reference to `meson_ion_fb_heap_id_get'
+aarch64-linux-gnu-ld: meson_gem.c:(.text+0x360): undefined reference to `meson_ion_fb_heap_id_get'
+aarch64-linux-gnu-ld: meson_gem.c:(.text+0x390): undefined reference to `meson_ion_codecmm_heap_id_get'
+aarch64-linux-gnu-ld: drivers/amlogic/drm/meson_gem.o: in function `am_meson_gem_object_free':
+(.text+0x504): undefined reference to `codec_mm_free_for_dma'
+aarch64-linux-gnu-ld: drivers/amlogic/drm/meson_vpu.o: in function `am_meson_vpu_unbind':
+meson_vpu.c:(.text+0x68): undefined reference to `amvecm_drm_gamma_disable'
+aarch64-linux-gnu-ld: meson_vpu.c:(.text+0x6c): undefined reference to `am_meson_ctm_disable'
+aarch64-linux-gnu-ld: drivers/amlogic/drm/meson_plane.o: in function `am_meson_plane_create':
+meson_plane.c:(.text+0x2300): undefined reference to `get_logo_osd_reverse'
+aarch64-linux-gnu-ld: drivers/amlogic/drm/meson_writeback.o: in function `meson_writeback_capture_picture':
+meson_writeback.c:(.text+0x79c): undefined reference to `vdin_capture_picture'
+aarch64-linux-gnu-ld: drivers/amlogic/drm/meson_writeback.o: in function `meson_writeback_get_format':
+meson_writeback.c:(.text+0x894): undefined reference to `vdin_get_support_pixel_format'
+aarch64-linux-gnu-ld: drivers/amlogic/drm/meson_logo.o: in function `am_meson_logo_init':
+meson_logo.c:(.text.unlikely+0x6b0): undefined reference to `get_logo_osd_reverse'
+aarch64-linux-gnu-ld: meson_logo.c:(.text.unlikely+0x6bc): undefined reference to `get_logo_fb_width'
+aarch64-linux-gnu-ld: meson_logo.c:(.text.unlikely+0x6c4): undefined reference to `get_logo_fb_height'
+aarch64-linux-gnu-ld: meson_logo.c:(.text.unlikely+0x6cc): undefined reference to `get_logo_display_bpp'
+aarch64-linux-gnu-ld: drivers/amlogic/drm/meson_crtc.o: in function `am_meson_crtc_atomic_flush':
+meson_crtc.c:(.text+0x47c): undefined reference to `amvecm_drm_gamma_disable'
+aarch64-linux-gnu-ld: meson_crtc.c:(.text+0x5a8): undefined reference to `am_meson_ctm_set'
+aarch64-linux-gnu-ld: meson_crtc.c:(.text+0x5e4): undefined reference to `amvecm_drm_get_gamma_size'
+aarch64-linux-gnu-ld: meson_crtc.c:(.text+0x5f4): undefined reference to `amvecm_drm_gamma_set'
+aarch64-linux-gnu-ld: meson_crtc.c:(.text+0x610): undefined reference to `am_meson_ctm_disable'
+aarch64-linux-gnu-ld: drivers/amlogic/drm/meson_crtc.o: in function `meson_crtc_reset':
+meson_crtc.c:(.text+0xdbc): undefined reference to `get_hdr_policy'
+aarch64-linux-gnu-ld: drivers/amlogic/drm/meson_crtc.o: in function `meson_crtc_bind':
+meson_crtc.c:(.text.unlikely+0x244): undefined reference to `amvecm_drm_init'
+aarch64-linux-gnu-ld: meson_crtc.c:(.text.unlikely+0x24c): undefined reference to `amvecm_drm_get_gamma_size'
+aarch64-linux-gnu-ld: drivers/amlogic/drm/meson_vpu_util.o: in function `meson_drm_canvas_config':
+meson_vpu_util.c:(.text+0x3f0): undefined reference to `canvas_config'
+aarch64-linux-gnu-ld: drivers/amlogic/drm/meson_vpu_util.o: in function `meson_drm_canvas_pool_alloc_table':
+meson_vpu_util.c:(.text+0x44c): undefined reference to `canvas_pool_alloc_canvas_table'
+aarch64-linux-gnu-ld: drivers/amlogic/drm/vpu-hw/meson_vpu_video_wrapper.o: in function `video_hw_init':
+meson_vpu_video_wrapper.c:(.text+0x2cc): undefined reference to `vfm_map_add'
+aarch64-linux-gnu-ld: meson_vpu_video_wrapper.c:(.text+0x2e0): undefined reference to `vf_provider_init'
+aarch64-linux-gnu-ld: drivers/amlogic/drm/vpu-hw/meson_vpu_video_wrapper.o: in function `video_hw_enable':
+meson_vpu_video_wrapper.c:(.text+0x4c8): undefined reference to `set_video_enabled'
+aarch64-linux-gnu-ld: drivers/amlogic/drm/vpu-hw/meson_vpu_video_wrapper.o: in function `video_check_state':
+meson_vpu_video_wrapper.c:(.text+0x6c0): undefined reference to `vf_reg_provider'
+aarch64-linux-gnu-ld: meson_vpu_video_wrapper.c:(.text+0x6d0): undefined reference to `vf_notify_receiver'
+aarch64-linux-gnu-ld: drivers/amlogic/drm/vpu-hw/meson_vpu_video_wrapper.o: in function `video_set_state':
+meson_vpu_video_wrapper.c:(.text+0x830): undefined reference to `set_post_blend_dummy_data'
+aarch64-linux-gnu-ld: meson_vpu_video_wrapper.c:(.text+0xdb4): undefined reference to `video_display_setframe'
+aarch64-linux-gnu-ld: meson_vpu_video_wrapper.c:(.text+0xe9c): undefined reference to `video_display_setframe'
+aarch64-linux-gnu-ld: drivers/amlogic/drm/vpu-hw/meson_vpu_video_wrapper.o: in function `video_hw_disable':
+meson_vpu_video_wrapper.c:(.text+0x1208): undefined reference to `video_display_setenable'
+aarch64-linux-gnu-ld: meson_vpu_video_wrapper.c:(.text+0x127c): undefined reference to `set_video_enabled'
+aarch64-linux-gnu-ld: meson_vpu_video_wrapper.c:(.text+0x1290): undefined reference to `vf_unreg_provider'
+aarch64-linux-gnu-ld: drivers/amlogic/drm/vpu-hw/meson_vpu_osd_mif.o: in function `osd_hw_fini':
+meson_vpu_osd_mif.c:(.text+0x358): undefined reference to `canvas_pool_free_canvas_table'
+aarch64-linux-gnu-ld: drivers/amlogic/drm/vpu-hw/meson_vpu_osd_mif.o: in function `osd_hw_init':
+meson_vpu_osd_mif.c:(.text+0xa94): undefined reference to `canvas_pool_alloc_canvas_table'
+aarch64-linux-gnu-ld: drivers/amlogic/drm/vpu-hw/meson_vpu_osd_mif.o: in function `osd_set_state':
+meson_vpu_osd_mif.c:(.text+0x1514): undefined reference to `canvas_config'
+aarch64-linux-gnu-ld: drivers/amlogic/drm/vpu-hw/meson_vpu_postblend.o: in function `postblend_check_state':
+meson_vpu_postblend.c:(.text+0x4cc): undefined reference to `set_video_zorder'
+aarch64-linux-gnu-ld: meson_vpu_postblend.c:(.text+0x4f8): undefined reference to `set_video_zorder'
+make: *** [Makefile:1216: vmlinux] Error 1
